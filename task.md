@@ -1,0 +1,9 @@
+- [x] 01. Create necessary folder structure: `data/`, `utils/`, `vector_store/`
+- [x] 02. Create `requirements.txt`
+- [x] 03. Create comprehensive mock dataset `data/products.csv`
+- [x] 04. Write `embeddings.py` to handle `SentenceTransformer`
+- [x] 05. Write `retriever.py` to manage FAISS index creation and semantic search
+- [x] 06. Write `llm_pipeline.py` to handle FLAN-T5 local inference
+- [x] 07. Write `app.py` for Streamlit interface
+- [x] 08. Write `README.md` with required educational and setup details
+- [x] 09. Verify the pipeline runs correctly

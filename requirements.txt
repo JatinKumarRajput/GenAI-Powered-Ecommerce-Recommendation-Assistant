@@ -1,0 +1,5 @@
+streamlit==1.32.0
+sentence-transformers==2.5.1
+faiss-cpu==1.8.0
+transformers==4.38.2
+pandas==2.2.1
